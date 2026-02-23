@@ -14,11 +14,11 @@
       },
       "asu_arrival_other": {
         "class_name": "Exponential",
-        "params": {"mean": 3.2}
+        "params": {"mean": 3.6}
       },
       "rehab_arrival_stroke": {
         "class_name": "Exponential",
-        "params": {"mean": 21.8}
+        "params": {"mean": 21}
       },
       "rehab_arrival_neuro": {
         "class_name": "Exponential",
@@ -28,7 +28,7 @@
         "class_name": "Exponential",
         "params": {"mean": 28.6}
       },
-  
+
       "asu_los_stroke_noesd": {
         "class_name": "Lognormal",
         "params": {"mean": 7.4, "stdev": 8.61}
@@ -53,7 +53,7 @@
         "class_name": "Lognormal",
         "params": {"mean": 3.8, "stdev": 5.2}
       },
-  
+
       "rehab_los_stroke_noesd": {
         "class_name": "Lognormal",
         "params": {"mean": 28.4, "stdev": 27.2}
@@ -74,7 +74,7 @@
         "class_name": "Lognormal",
         "params": {"mean": 16.1, "stdev": 14.1}
       },
-  
+
       "asu_routing_stroke": {
         "class_name": "DiscreteEmpirical",
         "params": {
@@ -103,7 +103,7 @@
           "freq": [0.05, 0.10, 0.85]
         }
       },
-  
+
       "rehab_routing_stroke": {
         "class_name": "DiscreteEmpirical",
         "params": {
@@ -134,4 +134,3 @@
       }
     }
   }
-  
