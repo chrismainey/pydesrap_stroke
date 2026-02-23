@@ -1,6 +1,6 @@
 # Log file for CM's attempt at simulation study
 
-Rate your expereince:
+Rate your experience:
 
 |          | Competency|
 |----------|-----------|
