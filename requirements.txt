@@ -8,7 +8,7 @@ nbformat==5.10.4
 nbqa==1.9.0
 numpy==2.2.2
 pandas==2.2.3
-pip==26.0.1
+pip==26.1
 plotly_express==0.4.1
 pylint==3.3.4
 pytest==8.3.4
